@@ -6,11 +6,11 @@ I built the project end-to-end, starting with raw Open University learning analy
 
 ## Dashboard
 
-![Student Early Warning System Dashboard](images/dashboard_overview.png)
+![Student Early Warning System Dashboard](images/dashboardOverview.png)
 
 The dashboard summarizes student risk across modules and provides a prioritized list of students who may benefit from intervention.
 
-![Individual Student Risk Profile](images/student_profile.png)
+![Individual Student Risk Profile](images/studentProfile.png)
 
 Individual profiles provide the student's predicted risk alongside early engagement, assessment performance, background information, and contextual warning signals.
 
