@@ -3,9 +3,9 @@ import pandas as pd
 import joblib
 
 
-# --------------------------------------------------
+ 
 # PAGE SETUP
-# --------------------------------------------------
+ 
 
 st.set_page_config(
     page_title="Student Early Warning System",
@@ -19,9 +19,9 @@ st.caption(
 )
 
 
-# --------------------------------------------------
+ 
 # LOAD DATA
-# --------------------------------------------------
+ 
 
 @st.cache_data
 def load_dashboard_data():
@@ -50,9 +50,9 @@ advisor_view, module_summary = load_dashboard_data()
 warning_thresholds = load_warning_thresholds()
 
 
-# --------------------------------------------------
+ 
 # SIDEBAR FILTERS
-# --------------------------------------------------
+ 
 
 st.sidebar.header("Filters")
 
@@ -84,9 +84,9 @@ selected_risk_levels = st.sidebar.multiselect(
 )
 
 
-# --------------------------------------------------
+ 
 # FILTER DATA
-# --------------------------------------------------
+ 
 
 filtered_students = advisor_view[
     advisor_view["code_module"].isin(
@@ -99,9 +99,9 @@ filtered_students = advisor_view[
 ].copy()
 
 
-# --------------------------------------------------
+ 
 # SUMMARY METRICS
-# --------------------------------------------------
+ 
 
 # Calculate the total number of students in the
 # currently selected modules using module_summary.
@@ -184,16 +184,16 @@ with col4:
 st.divider()
 
 
-# --------------------------------------------------
+ 
 # DASHBOARD CHARTS
-# --------------------------------------------------
+ 
 
 left_col, right_col = st.columns(2)
 
 
-# --------------------------------------------------
+ 
 # RISK LEVEL DISTRIBUTION
-# --------------------------------------------------
+ 
 
 with left_col:
 
@@ -217,9 +217,9 @@ with left_col:
     )
 
 
-# --------------------------------------------------
+ 
 # RISK RATE BY MODULE
-# --------------------------------------------------
+ 
 
 with right_col:
 
@@ -289,9 +289,9 @@ with right_col:
 st.divider()
 
 
-# --------------------------------------------------
+ 
 # PRIORITY STUDENTS
-# --------------------------------------------------
+ 
 
 st.subheader(
     "Priority Students"
@@ -369,9 +369,9 @@ st.dataframe(
 )
 
 
-# --------------------------------------------------
+ 
 # INDIVIDUAL STUDENT PROFILE
-# --------------------------------------------------
+ 
 
 st.divider()
 
