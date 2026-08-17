@@ -4,6 +4,16 @@ A machine learning project that predicts whether a student is at risk of **faili
 
 I built the project end-to-end, starting with raw Open University learning analytics data, using SQL to create student-level features, training and evaluating several classification models, and building a Streamlit dashboard for viewing and prioritizing at-risk students.
 
+## Dashboard
+
+![Student Early Warning System Dashboard](images/dashboard_overview.png)
+
+The dashboard summarizes student risk across modules and provides a prioritized list of students who may benefit from intervention.
+
+![Individual Student Risk Profile](images/student_profile.png)
+
+Individual profiles provide the student's predicted risk alongside early engagement, assessment performance, background information, and contextual warning signals.
+
 ## Project Goal
 
 The main question behind this project was:
