@@ -1,0 +1,15 @@
+data/raw/
+data/ews_dataset.csv
+models/*.joblib
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+
+venv/
+.venv/
+env/
+
+.vscode/
+.idea/
